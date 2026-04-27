@@ -1,0 +1,16 @@
+---
+title: "Free software movement"
+description: "social and political movement"
+source: "https://simple.wikipedia.org/wiki/Free_software_movement"
+tags: ["Archives", "history"]
+license: "CC BY-SA"
+---
+
+# Free software movement
+
+The free software movement is a software movement which aims to improve the user's rights on software and reducing proprietary (non-free) software through the use of operating systems such as Ubuntu. The movement is generally signified through open source software such as Mozilla Firefox, Mozilla Thunderbird, FileZilla and open source operating systems such as Linux and ReactOS. The movement is against non-free software that restricts the user's rights. Examples of non-free software include Microsoft Windows, Adobe Acrobat and UltraEdit.
+
+## Source
+
+- Wikipedia Simple English: [Free software movement](https://simple.wikipedia.org/wiki/Free_software_movement)
+- License: [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/)
